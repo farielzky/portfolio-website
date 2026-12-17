@@ -1,0 +1,37 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@theme",
+      "description": "Tailwind CSS v4 directive for defining theme design tokens (e.g. @theme inline { ... })."
+    },
+    {
+      "name": "@source",
+      "description": "Tailwind CSS v4 directive for explicitly registering template source paths."
+    },
+    {
+      "name": "@utility",
+      "description": "Tailwind CSS v4 directive for registering a custom utility class."
+    },
+    {
+      "name": "@variant",
+      "description": "Tailwind CSS v4 directive for applying a Tailwind variant to custom CSS."
+    },
+    {
+      "name": "@custom-variant",
+      "description": "Tailwind CSS v4 directive for defining a custom variant."
+    },
+    {
+      "name": "@plugin",
+      "description": "Tailwind CSS v4 directive for loading a legacy JS plugin."
+    },
+    {
+      "name": "@reference",
+      "description": "Tailwind CSS v4 directive for referencing theme variables and utilities without emitting duplicate CSS."
+    },
+    {
+      "name": "@apply",
+      "description": "Tailwind CSS directive for inlining utility classes into custom CSS."
+    }
+  ]
+}

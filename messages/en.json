@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "title": "Fariel — Mobile, Web & UI/UX Developer",
+    "description": "Portfolio of Muhammad Fariel Zaky Faheza — Informatics student at UPN Veteran Yogyakarta building mobile apps, web interfaces, and thoughtful UI/UX."
+  },
+  "nav": {
+    "identity": "Identity",
+    "work": "Work",
+    "about": "About",
+    "experience": "Journey",
+    "contact": "Contact",
+    "resume": "Résumé",
+    "themeToBlack": "Switch to Black mode",
+    "themeToPaper": "Switch to Paper mode",
+    "themePaperLabel": "Paper",
+    "themeBlackLabel": "Black",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "vol": "Portfolio",
+    "coords": "Yogyakarta, ID",
+    "est": "Est. 2026",
+    "badge": "Open to Mobile / Frontend / Full-stack internships",
+    "titleLine1": "Fariel designs",
+    "titleLine2Prefix": "& builds",
+    "rotatingWords": [
+      "mobile",
+      "web",
+      "UI/UX"
+    ],
+    "titleLine3Prefix": "apps for",
+    "titleLine3Highlight": "real",
+    "titleLine4": "moments.",
+    "rolePill": "Mobile · Web · UI/UX",
+    "bioLead": "Crafting",
+    "bioRest": "experiences — from Figma wireframes to shipped code. Lab Assistant & team lead at UPN “Veteran” Yogyakarta.",
+    "ctaWork": "Explore work",
+    "ctaContact": "Say hello",
+    "portraitCaption": "Fig. 01 — Fariel",
+    "portraitYear": "2026",
+    "flipToCard": "Flip for HR card",
+    "flipToPhoto": "Flip to photo",
+    "hrCardHeader": "HR SNAPSHOT · NO. 01",
+    "hrFields": {
+      "name": "Name",
+      "role": "Target",
+      "roleVal": "Mobile (Flutter) / Frontend / Full-stack Intern",
+      "study": "Education",
+      "studyVal": "UPN “Veteran” Yogyakarta · Informatics (GPA 3.69)",
+      "location": "Base",
+      "locationVal": "Yogyakarta, Indonesia (UTC+7)",
+      "lang": "Languages",
+      "langVal": "Indonesian (Native) · English (Fluent)"
+    },
+    "hats": {
+      "kicker": "Who I am in 3 clicks",
+      "items": [
+        {
+          "id": "builder",
+          "label": "Builder",
+          "headline": "Figma frames to shipped UI.",
+          "detail": "Flutter apps & Leaflet web tools crafted for real everyday friction.",
+          "proof": "SIAGA · SehatYuk"
+        },
+        {
+          "id": "teacher",
+          "label": "Lab Teacher",
+          "headline": "I teach C++ & algorithms.",
+          "detail": "Mentoring undergrads in graph algorithms, data structures & networks.",
+          "proof": "UPNVY Informatics Lab"
+        },
+        {
+          "id": "lead",
+          "label": "Team Lead",
+          "headline": "Structured for teams.",
+          "detail": "Led AMD Tech Gen x UPNVY seminar & split SehatYuk into 3 parallel Git tracks.",
+          "proof": "HIMATIF · ITC Mobile"
+        }
+      ]
+    },
+    "stackBox": {
+      "kicker": "Interactive stack",
+      "hint": "Tap a skill to see where I used it"
+    },
+    "credsBox": {
+      "kicker": "Quick credentials",
+      "gpaLabel": "GPA / 4.00",
+      "labLabel": "Informatics Lab",
+      "labVal": "Lab Asst.",
+      "certsLabel": "Verified Certs"
+    }
+  },
+  "work": {
+    "indexLabel": "No. 01",
+    "sectionName": "Selected work",
+    "headingLine1": "Real projects,",
+    "headingLine2Prefix": "up",
+    "headingLine2Accent": "close",
+    "headingLine2Suffix": ".",
+    "filters": {
+      "all": "All",
+      "mobile": "Mobile",
+      "web": "Web",
+      "ai": "AI & Data"
+    },
+    "flagship": "Flagship",
+    "supporting": "More work",
+    "readCaseStudy": "Full case study",
+    "code": "GitHub"
+  },
+  "experience": {
+    "indexLabel": "No. 02",
+    "sectionName": "Journey & Proof",
+    "headingPrefix": "Teaching, leading &",
+    "headingAccent": "shipping",
+    "headingSuffix": ".",
+    "tabs": {
+      "all": "All",
+      "work": "Tech & Work",
+      "org": "Leadership",
+      "education": "Education"
+    },
+    "tapHint": "Click any card for details",
+    "showDetails": "Details",
+    "hideDetails": "Close",
+    "certHeading": "Verified Certifications",
+    "certVerify": "Verify"
+  },
+  "contact": {
+    "indexLabel": "No. 03",
+    "sectionName": "Contact",
+    "headingLine1": "Let’s make something",
+    "headingLine2Accent": "meaningful",
+    "subtitle": "Hiring a Mobile (Flutter), Frontend, or UI-minded intern? Drop a quick message or grab my résumé.",
+    "copyEmail": "Copy email",
+    "copied": "Copied!",
+    "downloadResume": "Download Résumé (PDF)",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@company.com",
+      "subjectLabel": "Topic",
+      "subjectPlaceholder": "Internship opportunity, collaboration, or hello",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me a bit about the role or project...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "successTitle": "Message received.",
+      "successBody": "Thank you for reaching out — I’ll reply to your inbox shortly.",
+      "errorGeneric": "Something went wrong. Please email farielzakyy@gmail.com directly.",
+      "note": "Validated server-side with Zod."
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Muhammad Fariel Zaky Faheza",
+    "madeIn": "Crafted in Yogyakarta"
+  },
+  "caseStudy": {
+    "backToWork": "Back to all work",
+    "label": "Case Study",
+    "role": "Role",
+    "team": "Team",
+    "stack": "Tech stack",
+    "category": "Category",
+    "links": "Links",
+    "viewRepo": "GitHub Repo",
+    "interactiveDemo": "Project gallery",
+    "sections": {
+      "problem": "01 / The Problem",
+      "role": "02 / My Role",
+      "process": "03 / Process & Architecture",
+      "features": "04 / Key Features",
+      "decisions": "05 / Technical Challenges & Decisions",
+      "outcome": "06 / Outcome & What’s Next"
+    },
+    "nextProject": "Next project"
+  },
+  "notFound": {
+    "code": "404 — Page not found",
+    "titlePrefix": "This page has wandered",
+    "titleAccent": "off the grid",
+    "body": "The link may be outdated or moved. Let’s get you back home.",
+    "cta": "Return home"
+  }
+}

@@ -1,0 +1,116 @@
+/* ==========================================================================
+   Fariel Portfolio — Three-Layer Design Tokens
+   Themes: Paper (:root) & Black (.dark) | Accent: Botanical Sage (enriched)
+   Typography: Instrument Serif + Instrument Sans + Geist Mono
+   ========================================================================== */
+
+/* Layer 1: Primitive Tokens */
+:root {
+  /* Paper & Ink Neutrals */
+  --p-paper-50: #F7F4ED;
+  --p-paper-100: #F1ECE2;
+  --p-paper-200: #E9E3D6;
+  --p-paper-300: #D3CBBC;
+  --p-paper-600: #6B655C;
+  --p-paper-900: #151311;
+
+  --p-ink-50: #ECE7DE;
+  --p-ink-400: #8F8A82;
+  --p-ink-700: #262420;
+  --p-ink-850: #141413;
+  --p-ink-900: #0E0E0D;
+  --p-ink-950: #060606;
+
+  /* Botanical Sage Accent Ramp */
+  --p-sage-300: #8EC47B;
+  --p-sage-400: #7CB369;
+  --p-sage-500: #5E964D;
+  --p-sage-600: #4A803D;
+  --p-sage-700: #36692C;
+  --p-sage-800: #274F20;
+
+  /* Status / SIAGA Alert Accent */
+  --p-alert-500: #D95338;
+  --p-alert-600: #B83B23;
+
+  /* Typography */
+  --font-serif: var(--font-instrument-serif, 'Instrument Serif'), Georgia, serif;
+  --font-sans: var(--font-instrument-sans, 'Instrument Sans'), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono, 'Geist Mono'), ui-monospace, SFMono-Regular, monospace;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 180ms;
+  --duration-normal: 350ms;
+  --duration-slow: 700ms;
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+}
+
+/* Layer 2: Semantic Tokens — Paper Mode (Light) */
+:root {
+  --color-background: var(--p-paper-100);
+  --color-surface: var(--p-paper-200);
+  --color-surface-elevated: var(--p-paper-50);
+  --color-border: var(--p-paper-300);
+  --color-foreground: var(--p-paper-900);
+  --color-muted-foreground: var(--p-paper-600);
+
+  --color-accent: var(--p-sage-600);
+  --color-accent-text: var(--p-sage-700);
+  --color-accent-hover: var(--p-sage-800);
+  --color-accent-soft: rgba(54, 105, 44, 0.10);
+  --color-on-accent: var(--p-paper-100);
+
+  --color-destructive: var(--p-alert-600);
+  --color-ring: var(--p-sage-700);
+
+  --grain-opacity: 0.16;
+  --grain-blend: multiply;
+  --print-photo-filter: grayscale(1) contrast(1.04) brightness(0.98) sepia(0.08);
+}
+
+/* Layer 2: Semantic Tokens — Black Mode (Dark) */
+.dark {
+  --color-background: var(--p-ink-950);
+  --color-surface: var(--p-ink-900);
+  --color-surface-elevated: var(--p-ink-850);
+  --color-border: var(--p-ink-700);
+  --color-foreground: var(--p-ink-50);
+  --color-muted-foreground: var(--p-ink-400);
+
+  --color-accent: var(--p-sage-400);
+  --color-accent-text: var(--p-sage-400);
+  --color-accent-hover: var(--p-sage-300);
+  --color-accent-soft: rgba(124, 179, 105, 0.14);
+  --color-on-accent: #0A0A0A;
+
+  --color-destructive: var(--p-alert-500);
+  --color-ring: var(--p-sage-400);
+
+  --grain-opacity: 0.07;
+  --grain-blend: overlay;
+  --print-photo-filter: grayscale(1) contrast(1.06) brightness(0.88) sepia(0.12);
+}
+
+/* Layer 3: Component Tokens */
+:root,
+.dark {
+  --btn-primary-bg: var(--color-foreground);
+  --btn-primary-fg: var(--color-background);
+  --btn-primary-hover-bg: var(--color-accent-text);
+  --btn-primary-hover-fg: var(--color-on-accent);
+
+  --btn-ghost-border: var(--color-border);
+  --btn-ghost-fg: var(--color-foreground);
+  --btn-ghost-hover-border: var(--color-foreground);
+
+  --card-bg: var(--color-surface);
+  --card-border: var(--color-border);
+  --print-bg: var(--color-surface);
+  --print-border: var(--color-border);
+}

@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "title": "Fariel — Developer Mobile, Web & UI/UX",
+    "description": "Portofolio Muhammad Fariel Zaky Faheza — mahasiswa Informatika UPN Veteran Yogyakarta yang membangun aplikasi mobile, antarmuka web, dan desain UI/UX."
+  },
+  "nav": {
+    "identity": "Profil",
+    "work": "Karya",
+    "about": "Tentang",
+    "experience": "Perjalanan",
+    "contact": "Kontak",
+    "resume": "CV / Résumé",
+    "themeToBlack": "Ganti ke mode Hitam",
+    "themeToPaper": "Ganti ke mode Kertas",
+    "themePaperLabel": "Kertas",
+    "themeBlackLabel": "Hitam",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
+  },
+  "hero": {
+    "vol": "Portofolio — Vol. 01",
+    "coords": "Yogyakarta, ID",
+    "est": "Est. 2026",
+    "badge": "Terbuka untuk magang Mobile / Frontend / Full-stack",
+    "titleLine1": "Fariel merancang",
+    "titleLine2Prefix": "& membangun",
+    "rotatingWords": ["mobile", "web", "UI/UX"],
+    "titleLine3Prefix": "untuk momen",
+    "titleLine3Highlight": "nyata",
+    "titleLine4": "sehari-hari.",
+    "rolePill": "Mobile · Web · UI/UX",
+    "bioLead": "Merancang pengalaman",
+    "bioRest": "— dari wireframe Figma hingga kode siap pakai. Asisten Lab C++ & ketua tim di UPN “Veteran” Yogyakarta.",
+    "ctaWork": "Lihat karya",
+    "ctaContact": "Hubungi saya",
+    "portraitCaption": "Fig. 01 — Fariel",
+    "portraitYear": "2026",
+    "flipToCard": "Balik: Kartu HR",
+    "flipToPhoto": "Balik: Foto",
+    "hrCardHeader": "RINGKASAN HR · NO. 01",
+    "hrFields": {
+      "name": "Nama",
+      "role": "Target",
+      "roleVal": "Magang Mobile (Flutter) / Frontend / Full-stack",
+      "study": "Pendidikan",
+      "studyVal": "UPN “Veteran” Yogyakarta · Informatika (IPK 3.69)",
+      "location": "Domisili",
+      "locationVal": "Yogyakarta, Indonesia (WIB)",
+      "lang": "Bahasa",
+      "langVal": "Indonesia (Asli) · Inggris (Fasih)"
+    },
+    "hats": {
+      "kicker": "Kenali saya dalam 3 klik",
+      "items": [
+        {
+          "id": "builder",
+          "label": "Builder",
+          "headline": "Dari Figma ke kode siap pakai.",
+          "detail": "Aplikasi Flutter & web Leaflet untuk kebutuhan nyata sehari-hari.",
+          "proof": "SIAGA · SehatYuk"
+        },
+        {
+          "id": "teacher",
+          "label": "Asisten Lab",
+          "headline": "Mengajar C++ & algoritma.",
+          "detail": "Membimbing mahasiswa dalam algoritma graf, struktur data & jaringan.",
+          "proof": "Lab Informatika UPNVY"
+        },
+        {
+          "id": "lead",
+          "label": "Ketua Tim",
+          "headline": "Terbiasa memimpin kolaborasi.",
+          "detail": "Ketua Panitia AMD Tech Gen x UPNVY & membagi SehatYuk ke 3 jalur Git.",
+          "proof": "HIMATIF · ITC Mobile"
+        }
+      ]
+    },
+    "stackBox": {
+      "kicker": "Stack interaktif",
+      "hint": "Klik teknologi untuk melihat buktinya"
+    },
+    "credsBox": {
+      "kicker": "Kredensial ringkas",
+      "gpaLabel": "IPK / 4.00",
+      "labLabel": "Lab Informatika",
+      "labVal": "Asisten Lab",
+      "certsLabel": "Sertifikasi"
+    }
+  },
+  "work": {
+    "indexLabel": "No. 01",
+    "sectionName": "Karya pilihan",
+    "headingLine1": "Proyek nyata,",
+    "headingLine2Prefix": "lebih",
+    "headingLine2Accent": "dekat",
+    "headingLine2Suffix": ".",
+    "filters": {
+      "all": "Semua",
+      "mobile": "Mobile",
+      "web": "Web",
+      "ai": "AI & Data"
+    },
+    "flagship": "Utama",
+    "supporting": "Lainnya",
+    "readCaseStudy": "Studi kasus lengkap",
+    "code": "GitHub"
+  },
+  "experience": {
+    "indexLabel": "No. 02",
+    "sectionName": "Perjalanan & Bukti",
+    "headingPrefix": "Mengajar, memimpin &",
+    "headingAccent": "berkarya",
+    "headingSuffix": ".",
+    "tabs": {
+      "all": "Semua",
+      "work": "Teknis & Kerja",
+      "org": "Kepemimpinan",
+      "education": "Pendidikan"
+    },
+    "tapHint": "Klik kartu untuk melihat detail",
+    "showDetails": "Detail",
+    "hideDetails": "Tutup",
+    "certHeading": "Sertifikasi Terverifikasi",
+    "certVerify": "Verifikasi"
+  },
+  "contact": {
+    "indexLabel": "No. 03",
+    "sectionName": "Kontak",
+    "headingLine1": "Mari bangun sesuatu yang",
+    "headingLine2Accent": "bermakna",
+    "subtitle": "Mencari kandidat magang Mobile (Flutter), Frontend, atau UI engineer? Kirim pesan cepat atau unduh CV saya.",
+    "copyEmail": "Salin email",
+    "copied": "Tersalin!",
+    "downloadResume": "Unduh CV / Résumé (PDF)",
+    "form": {
+      "nameLabel": "Nama",
+      "namePlaceholder": "Nama Anda",
+      "emailLabel": "Email",
+      "emailPlaceholder": "anda@perusahaan.com",
+      "subjectLabel": "Topik",
+      "subjectPlaceholder": "Peluang magang, kolaborasi, atau sekadar menyapa",
+      "messageLabel": "Pesan",
+      "messagePlaceholder": "Ceritakan sedikit tentang posisi atau proyeknya...",
+      "submit": "Kirim pesan",
+      "sending": "Mengirim...",
+      "successTitle": "Pesan diterima.",
+      "successBody": "Terima kasih sudah menghubungi — saya akan segera membalas ke email Anda.",
+      "errorGeneric": "Terjadi kendala. Silakan kirim email langsung ke farielzakyy@gmail.com.",
+      "note": "Divalidasi di sisi server dengan Zod."
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Muhammad Fariel Zaky Faheza",
+    "madeIn": "Dirancang di Yogyakarta"
+  },
+  "caseStudy": {
+    "backToWork": "Kembali ke semua karya",
+    "label": "Studi Kasus",
+    "role": "Peran",
+    "team": "Tim",
+    "stack": "Teknologi",
+    "category": "Kategori",
+    "links": "Tautan",
+    "viewRepo": "Repo GitHub",
+    "interactiveDemo": "Galeri proyek",
+    "sections": {
+      "problem": "01 / Masalah",
+      "role": "02 / Peran Saya",
+      "process": "03 / Proses & Arsitektur",
+      "features": "04 / Fitur Utama",
+      "decisions": "05 / Tantangan & Keputusan Teknis",
+      "outcome": "06 / Hasil & Langkah Berikutnya"
+    },
+    "nextProject": "Proyek berikutnya"
+  },
+  "notFound": {
+    "code": "404 — Halaman tidak ditemukan",
+    "titlePrefix": "Halaman ini keluar",
+    "titleAccent": "dari jalur",
+    "body": "Tautan mungkin sudah berubah atau tidak tersedia. Mari kembali ke beranda.",
+    "cta": "Kembali ke beranda"
+  }
+}
